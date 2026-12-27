@@ -93,3 +93,6 @@ app.post("/auth/email/verify-otp", (req: Request, res: Response) => {
 
 const port = Number(process.env.PORT || 3000);
 app.listen(port, () => console.log(`OTP server running on :${port}`));
+app.get("/", (_req: Request, res: Response) => {
+  res.json({ ok: true, service: "tracebook-otp" });
+});
